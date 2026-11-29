@@ -36,7 +36,7 @@ Device identity module. Rewrites `ro.product.*` properties in memory via `resetp
 
 **[android-ota-block](https://github.com/LingMeng0001/android-ota-block)**
 
-System OTA update blocker for vivo/iQOO. Three layers: disable updater components, block network by UID via iptables, and a watchdog that re-applies within 60s if the system restores them.
+System OTA update blocker for vivo and iQOO devices. Applies three layers of protection: disabling updater components, blocking outbound traffic by UID through `iptables`, and a watchdog that re-disables restored components within 60 seconds.
 
 `Android` `iptables` `v1.0`
 
